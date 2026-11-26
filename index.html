@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Accessibility audit findings workspace starter">
+  <title>Accessibility Audit Workspace</title>
+  <link rel="stylesheet" href="./src/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <p class="eyebrow">RABTECH ACADEMY · TASK 2</p>
+    <h1>Accessibility Audit Workspace</h1>
+    <p>Record, review, and prioritise evidence-based accessibility findings.</p>
+  </header>
+  <main id="main" class="container">
+    <section aria-labelledby="new-finding-heading">
+      <h2 id="new-finding-heading">Add an audit finding</h2>
+      <form id="finding-form">
+        <label for="issue-title">Issue title</label>
+        <input id="issue-title" name="title" required maxlength="120">
+        <label for="issue-detail">Observation and evidence</label>
+        <textarea id="issue-detail" name="detail" required rows="4"></textarea>
+        <button type="submit">Save finding</button>
+        <p id="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+    <section aria-labelledby="findings-heading">
+      <h2 id="findings-heading">Saved findings</h2>
+      <ul id="findings-list"></ul>
+    </section>
+  </main>
+  <script src="./src/app.js" defer></script>
+</body>
+</html>
